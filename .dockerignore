@@ -1,0 +1,54 @@
+# Ignore local venvs and Python caches
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Logs, runtime files and DB
+*.log
+*.sqlite3
+celerybeat-schedule
+celerybeat.pid
+tmp/
+
+# Git and editor metadata
+.git/
+.gitignore
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Build / distribution
+build/
+dist/
+*.egg-info/
+*.egg
+wheels/
+share/python-wheels/
+
+# Test / CI
+.pytest_cache/
+.tox/
+.nox/
+coverage.xml
+htmlcov/
+
+# Python typecheckers
+.mypy_cache/
+.pyre/
+.pytype/
+
+
+# Dockerfiles and local build artifacts (if you want to include Dockerfile in build, remove this)
+Dockerfile
+Dockerfile.*
+
+# Ignore tmp archives and archive folder
+_archive/
+
+# Keep the context minimal: exclude anything not required for the application runtime
+# (adjust per your project if some entries are needed in the image)
